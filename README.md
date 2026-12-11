@@ -1,6 +1,6 @@
 # Bilibili 浏览增强 (Bilibili Browse Toolkit)
 
-一个基于 Tampermonkey (油猴) 的 B 站浏览增强脚本。
+一个基于 ScriptCat 的 B 站浏览增强脚本。
 
 ## ✨ 功能特性
 
@@ -11,7 +11,7 @@
 
 ## 📦 安装方法
 
-1. 首先，确保你的浏览器已经安装了 [Tampermonkey](https://www.tampermonkey.net/) 或 [Violentmonkey](https://violentmonkey.github.io/) 插件。
+1. 首先，确保你的浏览器已经安装了 [脚本猫 (ScriptCat)](https://scriptcat.org/)、[Tampermonkey](https://www.tampermonkey.net/) 或 [Violentmonkey](https://violentmonkey.github.io/) 等用户脚本管理器。
 2. 点击下方链接一键安装脚本：
    https://github.com/222zj/bilibili-browse-toolkit/raw/refs/heads/main/bilibili-browse-toolkit.user.js
 3. 打开 B 站，刷新页面即可体验。
